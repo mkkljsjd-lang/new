@@ -1,0 +1,8 @@
+{
+  "name": "Ravi, Ai~Digital app",
+  "description": "An advanced AI-powered digital workspace for students featuring rich-text notes, handwriting support, PDF reading, and intelligent summarization.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
